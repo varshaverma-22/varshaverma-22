@@ -1,77 +1,58 @@
+
 <h1 align="center">Hi 👋, I'm Varsha Verma</h1>
 
+<h3 align="center">ECE Undergraduate | NIT Durgapur | Batch of 2027</h3>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&width=750&lines=BTech+ECE+Student+@+NIT+Durgapur;Exploring+Both+Hardware+%26+Software+World;Blending+Code+%26+Circuits+to+Build+Smart+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&pause=1500&color=38BDF8&center=true&vCenter=true&width=600&lines=VLSI+%26+Embedded+Systems;Digital+Design+%7C+Verilog+%7C+RTL;Exploring+Hardware+Engineering" alt="Typing SVG" />
 </p>
 
 ---
 
-### 🎓 About Me
-Hi! I’m Varsha Verma, a pre-final year B.Tech student in **Electronics and Communication Engineering** @ **NIT Durgapur**.  
-I’m passionate about **exploring both hardware and software domains** and love building smart, real-world solutions that combine **circuits, sensors, and intelligent code**.
+### About Me
+
+I'm a final-year Electronics and Communication Engineering student at NIT Durgapur with an interest in VLSI design and embedded systems.
+
+I enjoy working with digital circuits, RTL design and microcontrollers. My projects range from low-power digital hardware and processor architecture to sensor-based embedded applications.
+
+- Currently strengthening my fundamentals in digital electronics, computer architecture and embedded systems.
+- Smart India Hackathon 2025 – Hardware Finalist.
+- Open to internship and graduate engineering opportunities.
 
 ---
 
-### 🌐 Connect with Me
+### Languages & Tools
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/varsha-verma-aa96b1241/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-VarshaVerma-blue?logo=linkedin" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/Verilog-HDL-2563EB?style=for-the-badge" alt="Verilog"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/Xilinx-Vivado-E01F27?style=for-the-badge" alt="Vivado"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge" alt="Proteus"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+---
+
+### Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Low-Power 8-bit ALU](https://github.com/varshaverma-22/Low_Power_ALU) | RTL design using operand isolation, functional verification and comparative power estimation. | Verilog, Vivado, Artix-7 |
+| [MIPS-32 Processor](https://github.com/varshaverma-22/MIPS32_Processor) | Five-stage pipelined processor with modular RTL design and simulation. | Verilog, Vivado |
+| [SafeStruct ESP32](https://github.com/varshaverma-22/SafeStruct-ESP32) | Multi-sensor hazard monitoring and threshold-based safety assessment system. | ESP32, Sensors |
+| [FollowSafe Robot](https://github.com/varshaverma-22/FollowSafe-Robot) | Arduino-based follow-me robot with sensor-based movement and collision warning. | Arduino, Proteus |
+
+---
+
+### Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/varsha-verma-aa96b1241/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-</p>
-
----
-
-### 🛠️ Languages and Tools
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="Arduino" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="40" height="40"/>
-</p>
-
----
-
-### 📌 Projects
-
-- 🤖 **Self-Driving Bot (Proteus Simulation)**  
-  Created a self-driving robot using Arduino and Proteus simulation to autonomously navigate and avoid obstacles using ultrasonic sensors and motor control. This project combines embedded system design and real-time decision-making to simulate autonomous driving.  
-  🔗 [GitHub Repo](https://github.com/varshaverma-22/self_driving_bot)
-
-- 🚦 **High-Speed Accident Prevention System**  
-  Developed an embedded system that detects obstacles within 10 cm using an ultrasonic sensor and automatically simulates braking via a servo motor. Real-time alerts provided through LEDs and buzzer.  
-  🔗 [GitHub Repo](https://github.com/varshaverma-22/control_system)
-
-- 🚧 **Obstacle Avoiding Robot**  
-  Built an obstacle avoiding robot using Arduino and ultrasonic sensors to detect and avoid objects with intelligent motor control.  
-  🔗 [GitHub Repo](https://github.com/varshaverma-22/obstacle_avoider_bot)
-
-- 🔐 **Smart Door Lock System using Arduino**  
-  Designed a secure door lock using Arduino Uno, keypad, and servo motor with password protection and real-time LCD status display.  
-  🔗 [GitHub Repo](https://github.com/varshaverma-22/smart_door_lock_system)
-
-- 🔄 **Return Exchange Cycle Detector**  
-  Developed a system to detect and analyze product return and exchange cycles using data processing techniques.  
-  🔗 [GitHub Repo](https://github.com/varshaverma-22/return_exchange_cycle_detector)
-
----
-
-### 📘 Currently Learning
-- 🔹 Data Structures & Algorithms (DSA)  
-- 🔹 Artificial Intelligence & Machine Learning (AI/ML)  
-
----
-
-### 📊 GitHub Stats & Languages
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshaverma-22&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=varshaverma-22&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <a href="mailto:vermavarsha2204@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
